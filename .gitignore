@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+._*
+
+# Editors
+*.swp
+*.swo
+*~
+.viminfo
+
+# Local machine overrides
+*.local
+.env

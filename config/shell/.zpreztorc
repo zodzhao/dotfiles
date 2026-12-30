@@ -1,0 +1,30 @@
+# ==============================================================================
+# Prezto configuration (https://github.com/sorin-ionescu/prezto)
+# ==============================================================================
+
+# Color output (auto set to 'no' on dumb terminals)
+zstyle ':prezto:*:*' color 'yes'
+
+# Modules to load (order matters)
+zstyle ':prezto:load' pmodule \
+  'environment' \
+  'terminal' \
+  'editor' \
+  'history' \
+  'directory' \
+  'spectrum' \
+  'utility' \
+  'completion' \
+  'git' \
+  'syntax-highlighting' \
+  'history-substring-search' \
+  'prompt'
+
+# Editor key bindings ('emacs' or 'vi')
+zstyle ':prezto:module:editor' key-bindings 'emacs'
+
+# Prompt theme ('sorin' works cleanly without requiring patched Powerline fonts)
+zstyle ':prezto:module:prompt' theme 'sorin'
+
+# Auto-set terminal window and tab titles
+zstyle ':prezto:module:terminal' auto-title 'yes'

@@ -1,0 +1,31 @@
+# ==============================================================================
+# Shared shell aliases (cross-platform: macOS & Linux/Ubuntu)
+# ==============================================================================
+
+# Directory navigation
+alias ..='cd ..'
+alias ...='cd ../..'
+alias ....='cd ../../..'
+
+# Cross-platform colored ls
+if [[ "$(uname -s)" == "Darwin" ]]; then
+  alias ls='ls -G'
+else
+  alias ls='ls --color=auto'
+fi
+alias ll='ls -alF'
+alias la='ls -A'
+alias l='ls -CF'
+
+# Grep with color
+alias grep='grep --color=auto'
+
+# Git shortcuts
+alias gs='git status -sb'
+alias gd='git diff'
+alias gl='git log --oneline --graph --decorate -n 20'
+
+# Tmux shortcuts
+alias ta='tmux attach -t'
+alias tl='tmux list-sessions'
+alias tn='tmux new-session -s'
